@@ -39,3 +39,11 @@ Only use what helps you. A bare `.md` file with no frontmatter is perfectly fine
 - Filenames: kebab-case when you can (`my-topic.md`); date prefixes optional (`2026-11-30-my-topic.md`).
 - When promoting `ideas/` → `drafts/` → `published/`, update `status` if you use frontmatter.
 - Keep tooling out of this repo unless it clearly reduces friction.
+
+## Writing skill (Agents & Automations)
+
+House writing guidance lives in `.cursor/skills/write-blog-post/`.
+
+- In Agent chat, invoke with `/write-blog-post` or ask to turn an idea into a publish-ready post.
+- Cloud Agents and Automations that use this repo load the skill automatically from `.cursor/skills/` (personal skill sync is not enough for Automations).
+- Voice and structure details: `.cursor/skills/write-blog-post/references/voice-and-style.md`.
