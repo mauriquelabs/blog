@@ -1,11 +1,11 @@
 ---
-title: "Introducing Mind the Beat"
+title: "What Mind the Beat is for"
 status: draft
 date: 2026-12-01
 tags: [mind-the-beat, music, community]
 ---
 
-# Introducing Mind the Beat
+# What Mind the Beat is for
 
 A night of electronic music can be a ticket, a queue, and a room that empties when the lights come up. For a lot of people that is enough. For others, the best nights feel like something else: shared values, a sense of care in the room, and a community that still exists after the last track.
 
